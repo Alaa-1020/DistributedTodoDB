@@ -1,0 +1,14 @@
+# CockroachDB runtime data
+/TodoCluster/TodoCluster/node1/
+/TodoCluster/TodoCluster/node2/
+/TodoCluster/TodoCluster/node3/
+/TodoCluster/TodoCluster/logs/
+
+# Python cache
+/Backend_new/__pycache__/
+
+# Generated load test results
+/Backend_new/load_w4.json
+/Backend_new/load_w8.json
+/Backend_new/load_w16.json
+/Backend_new/load_w16_ipv4.json

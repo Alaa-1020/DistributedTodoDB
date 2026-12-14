@@ -1,0 +1,168 @@
+{
+  "run_id": "161842_627ba1",
+  "started_at_utc": "2026-12-14T16:18:44.154612+00:00",
+  "base_url": "http://127.0.0.1:8000",
+  "user_id": "11111111-1111-4111-8111-111111111111",
+  "parameters": {
+    "workers": 16,
+    "creates": 200,
+    "idempotency_requests": 20,
+    "update_contenders": 16,
+    "health_requests": 90,
+    "timeout_s": 30.0
+  },
+  "scenarios": [
+    {
+      "name": "unique todo inserts",
+      "requests": 200,
+      "workers": 16,
+      "duration_s": 0.8187670999905095,
+      "throughput_rps": 244.2697074690938,
+      "latency_ms": {
+        "mean": 63.44203299988294,
+        "p50": 63.812599997618236,
+        "p95": 75.12140000471845,
+        "max": 84.20060000207741
+      },
+      "status_counts": {
+        "201": 200
+      },
+      "errors": []
+    },
+    {
+      "name": "same-key concurrent creates",
+      "requests": 20,
+      "workers": 16,
+      "duration_s": 0.3064156000036746,
+      "throughput_rps": 65.27082824686522,
+      "latency_ms": {
+        "mean": 176.2991300005524,
+        "p50": 209.43479999550618,
+        "p95": 226.88020000350662,
+        "max": 304.77950000204146
+      },
+      "status_counts": {
+        "201": 20
+      },
+      "errors": []
+    },
+    {
+      "name": "same-todo concurrent updates",
+      "requests": 16,
+      "workers": 16,
+      "duration_s": 0.17208530000061728,
+      "throughput_rps": 92.97714563616188,
+      "latency_ms": {
+        "mean": 94.97511874997144,
+        "p50": 77.322599987383,
+        "p95": 170.81799999868963,
+        "max": 170.81799999868963
+      },
+      "status_counts": {
+        "200": 1,
+        "409": 15
+      },
+      "errors": [
+        {
+          "status": 409,
+          "error": null,
+          "body": {
+            "detail": "Version mismatch: todo was modified by someone else (current version is 2). Re-fetch and retry."
+          }
+        },
+        {
+          "status": 409,
+          "error": null,
+          "body": {
+            "detail": "Version mismatch: todo was modified by someone else (current version is 2). Re-fetch and retry."
+          }
+        },
+        {
+          "status": 409,
+          "error": null,
+          "body": {
+            "detail": "Version mismatch: todo was modified by someone else (current version is 2). Re-fetch and retry."
+          }
+        },
+        {
+          "status": 409,
+          "error": null,
+          "body": {
+            "detail": "Version mismatch: todo was modified by someone else (current version is 2). Re-fetch and retry."
+          }
+        },
+        {
+          "status": 409,
+          "error": null,
+          "body": {
+            "detail": "Version mismatch: todo was modified by someone else (current version is 2). Re-fetch and retry."
+          }
+        },
+        {
+          "status": 409,
+          "error": null,
+          "body": {
+            "detail": "Version mismatch: todo was modified by someone else (current version is 2). Re-fetch and retry."
+          }
+        },
+        {
+          "status": 409,
+          "error": null,
+          "body": {
+            "detail": "Version mismatch: todo was modified by someone else (current version is 2). Re-fetch and retry."
+          }
+        },
+        {
+          "status": 409,
+          "error": null,
+          "body": {
+            "detail": "Version mismatch: todo was modified by someone else (current version is 2). Re-fetch and retry."
+          }
+        },
+        {
+          "status": 409,
+          "error": null,
+          "body": {
+            "detail": "Version mismatch: todo was modified by someone else (current version is 2). Re-fetch and retry."
+          }
+        },
+        {
+          "status": 409,
+          "error": null,
+          "body": {
+            "detail": "Version mismatch: todo was modified by someone else (current version is 2). Re-fetch and retry."
+          }
+        }
+      ]
+    },
+    {
+      "name": "health / node-routing samples",
+      "requests": 90,
+      "workers": 16,
+      "duration_s": 0.16583740001078695,
+      "throughput_rps": 542.7002593754239,
+      "latency_ms": {
+        "mean": 27.4188822219407,
+        "p50": 27.460299999802373,
+        "p95": 35.75529999216087,
+        "max": 41.129899997031316
+      },
+      "status_counts": {
+        "200": 90
+      },
+      "errors": []
+    }
+  ],
+  "observed_node_ids": {
+    "1": 26,
+    "3": 33,
+    "2": 31
+  },
+  "checks": {
+    "all_unique_inserts_created_once": true,
+    "same_key_returns_one_todo": true,
+    "one_update_wins_others_get_conflict": true,
+    "all_health_requests_succeeded": true
+  },
+  "passed": true
+}
