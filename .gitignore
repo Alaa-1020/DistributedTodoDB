@@ -12,3 +12,11 @@
 /Backend_new/load_w8.json
 /Backend_new/load_w16.json
 /Backend_new/load_w16_ipv4.json
+node1/
+node2/
+node3/
+certs/
+node_modules/
+*.key
+.env
+*.log
