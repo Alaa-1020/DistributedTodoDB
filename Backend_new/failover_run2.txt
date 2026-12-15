@@ -1,0 +1,294 @@
+21:26:36.041  START run a93ceb for 180 s. Stop a node now whenever you like.
+21:26:40.850  HEALTH 200 {"node_id":3}
+21:26:40.870  failover a93ceb w0 #1  attempt 1: 201 (4.19 s)
+21:26:40.901  failover a93ceb w3 #1  attempt 1: 201 (4.25 s)
+21:26:40.902  failover a93ceb w2 #1  attempt 1: 201 (4.22 s)
+21:26:40.913  failover a93ceb w1 #1  attempt 1: 201 (4.25 s)
+21:26:43.463  failover a93ceb w0 #2  attempt 1: 201 (2.09 s)
+21:26:43.490  failover a93ceb w2 #2  attempt 1: 201 (2.09 s)
+21:26:43.493  failover a93ceb w3 #2  attempt 1: 201 (2.09 s)
+21:26:43.505  failover a93ceb w1 #2  attempt 1: 201 (2.09 s)
+21:26:43.898  HEALTH 200 {"node_id":2}
+21:26:46.044  failover a93ceb w0 #3  attempt 1: 201 (2.08 s)
+21:26:46.084  failover a93ceb w2 #3  attempt 1: 201 (2.09 s)
+21:26:46.086  failover a93ceb w3 #3  attempt 1: 201 (2.09 s)
+21:26:46.091  failover a93ceb w1 #3  attempt 1: 201 (2.08 s)
+21:26:46.951  HEALTH 200 {"node_id":1}
+21:26:48.657  failover a93ceb w0 #4  attempt 1: 201 (2.11 s)
+21:26:48.690  failover a93ceb w3 #4  attempt 1: 201 (2.10 s)
+21:26:48.691  failover a93ceb w2 #4  attempt 1: 201 (2.11 s)
+21:26:48.714  failover a93ceb w1 #4  attempt 1: 201 (2.12 s)
+21:26:50.041  HEALTH 200 {"node_id":3}
+21:26:51.255  failover a93ceb w0 #5  attempt 1: 201 (2.10 s)
+21:26:51.319  failover a93ceb w2 #5  attempt 1: 201 (2.13 s)
+21:26:51.319  failover a93ceb w3 #5  attempt 1: 201 (2.13 s)
+21:26:51.321  failover a93ceb w1 #5  attempt 1: 201 (2.11 s)
+21:26:53.115  HEALTH 200 {"node_id":1}
+21:26:53.843  failover a93ceb w0 #6  attempt 1: 201 (2.09 s)
+21:26:53.908  failover a93ceb w3 #6  attempt 1: 201 (2.09 s)
+21:26:53.947  failover a93ceb w1 #6  attempt 1: 201 (2.12 s)
+21:26:53.948  failover a93ceb w2 #6  attempt 1: 201 (2.13 s)
+21:26:56.190  HEALTH 200 {"node_id":3}
+21:26:56.457  failover a93ceb w0 #7  attempt 1: 201 (2.11 s)
+21:26:56.500  failover a93ceb w3 #7  attempt 1: 201 (2.09 s)
+21:26:56.530  failover a93ceb w1 #7  attempt 1: 201 (2.08 s)
+21:26:56.530  failover a93ceb w2 #7  attempt 1: 201 (2.08 s)
+21:26:59.051  failover a93ceb w0 #8  attempt 1: 201 (2.09 s)
+21:26:59.104  failover a93ceb w3 #8  attempt 1: 201 (2.10 s)
+21:26:59.119  failover a93ceb w1 #8  attempt 1: 201 (2.09 s)
+21:26:59.122  failover a93ceb w2 #8  attempt 1: 201 (2.09 s)
+21:26:59.261  HEALTH 200 {"node_id":1}
+21:27:01.648  failover a93ceb w0 #9  attempt 1: 201 (2.10 s)
+21:27:01.702  failover a93ceb w3 #9  attempt 1: 201 (2.10 s)
+21:27:01.702  failover a93ceb w2 #9  attempt 1: 201 (2.08 s)
+21:27:01.714  failover a93ceb w1 #9  attempt 1: 201 (2.09 s)
+21:27:02.330  HEALTH 200 {"node_id":3}
+21:27:04.215  failover a93ceb w0 #10  attempt 1: 201 (2.07 s)
+21:27:04.272  failover a93ceb w3 #10  attempt 1: 201 (2.07 s)
+21:27:04.274  failover a93ceb w2 #10  attempt 1: 201 (2.07 s)
+21:27:04.299  failover a93ceb w1 #10  attempt 1: 201 (2.08 s)
+21:27:05.381  HEALTH 200 {"node_id":3}
+21:27:06.798  failover a93ceb w0 #11  attempt 1: 201 (2.08 s)
+21:27:06.861  failover a93ceb w3 #11  attempt 1: 201 (2.09 s)
+21:27:06.875  failover a93ceb w2 #11  attempt 1: 201 (2.10 s)
+21:27:06.900  failover a93ceb w1 #11  attempt 1: 201 (2.10 s)
+21:27:08.452  HEALTH 200 {"node_id":2}
+21:27:09.392  failover a93ceb w0 #12  attempt 1: 201 (2.09 s)
+21:27:09.445  failover a93ceb w3 #12  attempt 1: 201 (2.08 s)
+21:27:09.471  failover a93ceb w2 #12  attempt 1: 201 (2.09 s)
+21:27:09.499  failover a93ceb w1 #12  attempt 1: 201 (2.10 s)
+21:27:11.515  HEALTH 200 {"node_id":2}
+21:27:14.554  HEALTH 200 {"node_id":1}
+21:27:19.458  failover a93ceb w2 #13  attempt 1: 201 (9.49 s)
+21:27:21.259  failover a93ceb w1 #13  attempt 1: 201 (11.26 s)
+21:27:21.690  HEALTH 200 {"node_id":2}
+21:27:23.479  failover a93ceb w3 #13  attempt 1: 201 (13.53 s)
+21:27:23.835  failover a93ceb w1 #14  attempt 1: 201 (2.07 s)
+21:27:23.867  failover a93ceb w0 #13  attempt 1: 201 (13.97 s)
+21:27:24.751  HEALTH 200 {"node_id":1}
+21:27:26.080  failover a93ceb w2 #14  attempt 1: 201 (6.12 s)
+21:27:26.419  failover a93ceb w1 #15  attempt 1: 201 (2.08 s)
+21:27:29.001  failover a93ceb w1 #16  attempt 1: 201 (2.08 s)
+21:27:30.158  failover a93ceb w3 #14  attempt 1: 201 (6.18 s)
+21:27:30.549  failover a93ceb w0 #14  attempt 1: 201 (6.18 s)
+21:27:31.865  HEALTH 200 {"node_id":2}
+21:27:32.741  failover a93ceb w3 #15  attempt 1: 201 (2.08 s)
+21:27:32.749  failover a93ceb w2 #15  attempt 1: 201 (6.17 s)
+21:27:35.330  failover a93ceb w3 #16  attempt 1: 201 (2.09 s)
+21:27:35.658  failover a93ceb w1 #17  attempt 1: 201 (6.16 s)
+21:27:37.243  failover a93ceb w0 #15  attempt 1: 201 (6.19 s)
+21:27:37.932  failover a93ceb w3 #17  attempt 1: 201 (2.10 s)
+21:27:38.278  failover a93ceb w1 #18  attempt 1: 201 (2.12 s)
+21:27:39.033  HEALTH 200 {"node_id":1}
+21:27:39.460  failover a93ceb w2 #16  attempt 1: 201 (6.21 s)
+21:27:39.856  failover a93ceb w0 #16  attempt 1: 201 (2.11 s)
+21:27:40.528  failover a93ceb w3 #18  attempt 1: 201 (2.10 s)
+21:27:40.868  failover a93ceb w1 #19  attempt 1: 201 (2.09 s)
+21:27:42.439  failover a93ceb w0 #17  attempt 1: 201 (2.08 s)
+21:27:43.112  failover a93ceb w3 #19  attempt 1: 201 (2.08 s)
+21:27:43.449  failover a93ceb w1 #20  attempt 1: 201 (2.08 s)
+21:27:45.009  failover a93ceb w0 #18  attempt 1: 201 (2.07 s)
+21:27:46.030  failover a93ceb w1 #21  attempt 1: 201 (2.08 s)
+21:27:46.159  HEALTH 200 {"node_id":1}
+21:27:46.167  failover a93ceb w2 #17  attempt 1: 201 (6.21 s)
+21:27:47.609  failover a93ceb w0 #19  attempt 1: 201 (2.10 s)
+21:27:48.632  failover a93ceb w1 #22  attempt 1: 201 (2.10 s)
+21:27:49.207  HEALTH 200 {"node_id":1}
+21:27:49.797  failover a93ceb w3 #20  attempt 1: 201 (6.18 s)
+21:27:50.182  failover a93ceb w0 #20  attempt 1: 201 (2.07 s)
+21:27:51.207  failover a93ceb w1 #23  attempt 1: 201 (2.07 s)
+21:27:52.281  HEALTH 200 {"node_id":1}
+21:27:52.372  failover a93ceb w3 #21  attempt 1: 201 (2.07 s)
+21:27:52.849  failover a93ceb w2 #18  attempt 1: 201 (6.18 s)
+21:27:55.338  HEALTH 200 {"node_id":1}
+21:27:55.414  failover a93ceb w2 #19  attempt 1: 201 (2.06 s)
+21:27:56.850  failover a93ceb w0 #21  attempt 1: 201 (6.17 s)
+21:27:57.839  failover a93ceb w1 #24  attempt 1: 201 (6.13 s)
+21:27:58.398  HEALTH 200 {"node_id":1}
+21:27:59.048  failover a93ceb w3 #22  attempt 1: 201 (6.18 s)
+21:27:59.446  failover a93ceb w0 #22  attempt 1: 201 (2.10 s)
+21:28:00.427  failover a93ceb w1 #25  attempt 1: 201 (2.09 s)
+21:28:01.445  HEALTH 200 {"node_id":1}
+21:28:02.052  failover a93ceb w2 #20  attempt 1: 201 (6.14 s)
+21:28:03.039  failover a93ceb w1 #26  attempt 1: 201 (2.11 s)
+21:28:04.497  HEALTH 200 {"node_id":1}
+21:28:06.279  failover a93ceb w3 #23  attempt 1: 201 (6.73 s)
+21:28:06.280  failover a93ceb w0 #23  attempt 1: 201 (6.33 s)
+21:28:06.283  failover a93ceb w1 #27  attempt 1: 201 (2.74 s)
+21:28:06.283  failover a93ceb w2 #21  attempt 1: 201 (3.73 s)
+21:28:07.576  HEALTH 200 {"node_id":2}
+21:28:08.886  failover a93ceb w2 #22  attempt 1: 201 (2.10 s)
+21:28:08.886  failover a93ceb w3 #24  attempt 1: 201 (2.10 s)
+21:28:08.901  failover a93ceb w0 #24  attempt 1: 201 (2.12 s)
+21:28:08.910  failover a93ceb w1 #28  attempt 1: 201 (2.12 s)
+21:28:10.641  HEALTH 200 {"node_id":1}
+21:28:11.465  failover a93ceb w2 #23  attempt 1: 201 (2.08 s)
+21:28:11.468  failover a93ceb w3 #25  attempt 1: 201 (2.08 s)
+21:28:11.495  failover a93ceb w0 #25  attempt 1: 201 (2.09 s)
+21:28:11.495  failover a93ceb w1 #29  attempt 1: 201 (2.08 s)
+21:28:13.700  HEALTH 200 {"node_id":3}
+21:28:14.059  failover a93ceb w2 #24  attempt 1: 201 (2.09 s)
+21:28:14.062  failover a93ceb w3 #26  attempt 1: 201 (2.09 s)
+21:28:14.066  failover a93ceb w0 #26  attempt 1: 201 (2.07 s)
+21:28:14.073  failover a93ceb w1 #30  attempt 1: 201 (2.08 s)
+21:28:16.645  failover a93ceb w0 #27  attempt 1: 201 (2.08 s)
+21:28:16.648  failover a93ceb w2 #25  attempt 1: 201 (2.09 s)
+21:28:16.656  failover a93ceb w3 #27  attempt 1: 201 (2.09 s)
+21:28:16.669  failover a93ceb w1 #31  attempt 1: 201 (2.10 s)
+21:28:16.749  HEALTH 200 {"node_id":1}
+21:28:19.267  failover a93ceb w0 #28  attempt 1: 201 (2.12 s)
+21:28:19.273  failover a93ceb w3 #28  attempt 1: 201 (2.12 s)
+21:28:19.273  failover a93ceb w2 #26  attempt 1: 201 (2.12 s)
+21:28:19.287  failover a93ceb w1 #32  attempt 1: 201 (2.12 s)
+21:28:19.827  HEALTH 200 {"node_id":3}
+21:28:21.880  failover a93ceb w3 #29  attempt 1: 201 (2.11 s)
+21:28:21.881  failover a93ceb w0 #29  attempt 1: 201 (2.11 s)
+21:28:21.882  failover a93ceb w2 #27  attempt 1: 201 (2.11 s)
+21:28:21.884  failover a93ceb w1 #33  attempt 1: 201 (2.10 s)
+21:28:22.888  HEALTH 200 {"node_id":3}
+21:28:24.551  failover a93ceb w3 #30  attempt 1: 201 (2.17 s)
+21:28:24.557  failover a93ceb w2 #28  attempt 1: 201 (2.17 s)
+21:28:24.559  failover a93ceb w1 #34  attempt 1: 201 (2.17 s)
+21:28:24.559  failover a93ceb w0 #30  attempt 1: 201 (2.18 s)
+21:28:25.946  HEALTH 200 {"node_id":1}
+21:28:27.139  failover a93ceb w3 #31  attempt 1: 201 (2.09 s)
+21:28:27.162  failover a93ceb w2 #29  attempt 1: 201 (2.10 s)
+21:28:27.177  failover a93ceb w0 #31  attempt 1: 201 (2.12 s)
+21:28:27.189  failover a93ceb w1 #35  attempt 1: 201 (2.13 s)
+21:28:29.021  HEALTH 200 {"node_id":3}
+21:28:29.742  failover a93ceb w3 #32  attempt 1: 201 (2.10 s)
+21:28:29.744  failover a93ceb w2 #30  attempt 1: 201 (2.08 s)
+21:28:29.750  failover a93ceb w1 #36  attempt 1: 201 (2.06 s)
+21:28:29.756  failover a93ceb w0 #32  attempt 1: 201 (2.08 s)
+21:28:32.052  HEALTH 200 {"node_id":3}
+21:28:32.317  failover a93ceb w2 #31  attempt 1: 201 (2.07 s)
+21:28:32.324  failover a93ceb w3 #33  attempt 1: 201 (2.08 s)
+21:28:32.333  failover a93ceb w0 #33  attempt 1: 201 (2.08 s)
+21:28:32.350  failover a93ceb w1 #37  attempt 1: 201 (2.10 s)
+21:28:34.915  failover a93ceb w2 #32  attempt 1: 201 (2.10 s)
+21:28:34.918  failover a93ceb w3 #34  attempt 1: 201 (2.09 s)
+21:28:34.930  failover a93ceb w1 #38  attempt 1: 201 (2.08 s)
+21:28:34.939  failover a93ceb w0 #34  attempt 1: 201 (2.11 s)
+21:28:35.104  HEALTH 200 {"node_id":3}
+21:28:37.520  failover a93ceb w1 #39  attempt 1: 201 (2.09 s)
+21:28:37.520  failover a93ceb w2 #33  attempt 1: 201 (2.10 s)
+21:28:37.524  failover a93ceb w3 #35  attempt 1: 201 (2.11 s)
+21:28:37.524  failover a93ceb w0 #35  attempt 1: 201 (2.08 s)
+21:28:38.138  HEALTH 200 {"node_id":1}
+21:28:40.092  failover a93ceb w0 #36  attempt 1: 201 (2.07 s)
+21:28:40.107  failover a93ceb w1 #40  attempt 1: 201 (2.09 s)
+21:28:40.107  failover a93ceb w2 #34  attempt 1: 201 (2.09 s)
+21:28:40.136  failover a93ceb w3 #36  attempt 1: 201 (2.11 s)
+21:28:41.194  HEALTH 200 {"node_id":1}
+21:28:42.671  failover a93ceb w0 #37  attempt 1: 201 (2.08 s)
+21:28:42.705  failover a93ceb w2 #35  attempt 1: 201 (2.10 s)
+21:28:42.706  failover a93ceb w1 #41  attempt 1: 201 (2.10 s)
+21:28:42.732  failover a93ceb w3 #37  attempt 1: 201 (2.10 s)
+21:28:44.252  HEALTH 200 {"node_id":2}
+21:28:45.259  failover a93ceb w0 #38  attempt 1: 201 (2.09 s)
+21:28:45.289  failover a93ceb w1 #42  attempt 1: 201 (2.08 s)
+21:28:45.292  failover a93ceb w3 #38  attempt 1: 201 (2.06 s)
+21:28:45.292  failover a93ceb w2 #36  attempt 1: 201 (2.09 s)
+21:28:47.306  HEALTH 200 {"node_id":2}
+21:28:47.870  failover a93ceb w0 #39  attempt 1: 201 (2.11 s)
+21:28:47.877  failover a93ceb w3 #39  attempt 1: 201 (2.08 s)
+21:28:47.881  failover a93ceb w2 #37  attempt 1: 201 (2.09 s)
+21:28:47.882  failover a93ceb w1 #43  attempt 1: 201 (2.09 s)
+21:28:50.373  HEALTH 200 {"node_id":3}
+21:28:50.463  failover a93ceb w3 #40  attempt 1: 201 (2.09 s)
+21:28:50.471  failover a93ceb w2 #38  attempt 1: 201 (2.09 s)
+21:28:50.471  failover a93ceb w0 #40  attempt 1: 201 (2.10 s)
+21:28:50.472  failover a93ceb w1 #44  attempt 1: 201 (2.09 s)
+21:28:53.051  failover a93ceb w3 #41  attempt 1: 201 (2.09 s)
+21:28:53.059  failover a93ceb w1 #45  attempt 1: 201 (2.09 s)
+21:28:53.066  failover a93ceb w0 #41  attempt 1: 201 (2.09 s)
+21:28:53.066  failover a93ceb w2 #39  attempt 1: 201 (2.09 s)
+21:28:53.448  HEALTH 200 {"node_id":2}
+21:28:55.655  failover a93ceb w3 #42  attempt 1: 201 (2.10 s)
+21:28:55.659  failover a93ceb w1 #46  attempt 1: 201 (2.10 s)
+21:28:55.672  failover a93ceb w2 #40  attempt 1: 201 (2.11 s)
+21:28:55.692  failover a93ceb w0 #42  attempt 1: 201 (2.13 s)
+21:28:56.492  HEALTH 200 {"node_id":3}
+21:28:58.264  failover a93ceb w1 #47  attempt 1: 201 (2.10 s)
+21:28:58.267  failover a93ceb w2 #41  attempt 1: 201 (2.09 s)
+21:28:58.267  failover a93ceb w3 #43  attempt 1: 201 (2.11 s)
+21:28:58.279  failover a93ceb w0 #43  attempt 1: 201 (2.09 s)
+21:28:59.557  HEALTH 200 {"node_id":3}
+21:29:00.859  failover a93ceb w3 #44  attempt 1: 201 (2.09 s)
+21:29:00.859  failover a93ceb w0 #44  attempt 1: 201 (2.08 s)
+21:29:00.860  failover a93ceb w2 #42  attempt 1: 201 (2.09 s)
+21:29:00.860  failover a93ceb w1 #48  attempt 1: 201 (2.10 s)
+21:29:02.608  HEALTH 200 {"node_id":3}
+21:29:03.458  failover a93ceb w1 #49  attempt 1: 201 (2.10 s)
+21:29:03.461  failover a93ceb w2 #43  attempt 1: 201 (2.10 s)
+21:29:03.462  failover a93ceb w3 #45  attempt 1: 201 (2.10 s)
+21:29:03.462  failover a93ceb w0 #45  attempt 1: 201 (2.10 s)
+21:29:05.646  HEALTH 200 {"node_id":3}
+21:29:06.054  failover a93ceb w3 #46  attempt 1: 201 (2.09 s)
+21:29:06.055  failover a93ceb w0 #46  attempt 1: 201 (2.09 s)
+21:29:06.067  failover a93ceb w2 #44  attempt 1: 201 (2.10 s)
+21:29:06.067  failover a93ceb w1 #50  attempt 1: 201 (2.11 s)
+21:29:08.648  failover a93ceb w0 #47  attempt 1: 201 (2.09 s)
+21:29:08.649  failover a93ceb w3 #47  attempt 1: 201 (2.09 s)
+21:29:08.662  failover a93ceb w1 #51  attempt 1: 201 (2.09 s)
+21:29:08.666  failover a93ceb w2 #45  attempt 1: 201 (2.10 s)
+21:29:08.691  HEALTH 200 {"node_id":2}
+21:29:11.242  failover a93ceb w0 #48  attempt 1: 201 (2.09 s)
+21:29:11.242  failover a93ceb w3 #48  attempt 1: 201 (2.09 s)
+21:29:11.258  failover a93ceb w1 #52  attempt 1: 201 (2.10 s)
+21:29:11.258  failover a93ceb w2 #46  attempt 1: 201 (2.09 s)
+21:29:11.776  HEALTH 200 {"node_id":3}
+21:29:13.829  failover a93ceb w3 #49  attempt 1: 201 (2.08 s)
+21:29:13.831  failover a93ceb w0 #49  attempt 1: 201 (2.09 s)
+21:29:13.846  failover a93ceb w2 #47  attempt 1: 201 (2.08 s)
+21:29:13.861  failover a93ceb w1 #53  attempt 1: 201 (2.10 s)
+21:29:14.827  HEALTH 200 {"node_id":3}
+21:29:16.430  failover a93ceb w3 #50  attempt 1: 201 (2.10 s)
+21:29:16.433  failover a93ceb w0 #50  attempt 1: 201 (2.10 s)
+21:29:16.456  failover a93ceb w2 #48  attempt 1: 201 (2.11 s)
+21:29:16.457  failover a93ceb w1 #54  attempt 1: 201 (2.10 s)
+21:29:17.890  HEALTH 200 {"node_id":1}
+21:29:19.039  failover a93ceb w0 #51  attempt 1: 201 (2.11 s)
+21:29:19.040  failover a93ceb w3 #51  attempt 1: 201 (2.11 s)
+21:29:19.080  failover a93ceb w2 #49  attempt 1: 201 (2.12 s)
+21:29:19.080  failover a93ceb w1 #55  attempt 1: 201 (2.12 s)
+21:29:20.945  HEALTH 200 {"node_id":3}
+21:29:21.627  failover a93ceb w0 #52  attempt 1: 201 (2.09 s)
+21:29:21.629  failover a93ceb w3 #52  attempt 1: 201 (2.09 s)
+21:29:21.659  failover a93ceb w2 #50  attempt 1: 201 (2.08 s)
+21:29:21.659  failover a93ceb w1 #56  attempt 1: 201 (2.08 s)
+21:29:23.994  HEALTH 200 {"node_id":3}
+21:29:24.199  failover a93ceb w3 #53  attempt 1: 201 (2.07 s)
+21:29:24.225  failover a93ceb w0 #53  attempt 1: 201 (2.10 s)
+21:29:24.242  failover a93ceb w1 #57  attempt 1: 201 (2.08 s)
+21:29:24.251  failover a93ceb w2 #51  attempt 1: 201 (2.09 s)
+21:29:26.794  failover a93ceb w3 #54  attempt 1: 201 (2.09 s)
+21:29:26.812  failover a93ceb w0 #54  attempt 1: 201 (2.08 s)
+21:29:26.825  failover a93ceb w1 #58  attempt 1: 201 (2.08 s)
+21:29:26.837  failover a93ceb w2 #52  attempt 1: 201 (2.09 s)
+21:29:27.062  HEALTH 200 {"node_id":1}
+21:29:29.359  failover a93ceb w3 #55  attempt 1: 201 (2.06 s)
+21:29:29.397  failover a93ceb w0 #55  attempt 1: 201 (2.08 s)
+21:29:29.403  failover a93ceb w1 #59  attempt 1: 201 (2.08 s)
+21:29:29.414  failover a93ceb w2 #53  attempt 1: 201 (2.08 s)
+21:29:30.124  HEALTH 200 {"node_id":3}
+21:29:31.936  failover a93ceb w3 #56  attempt 1: 201 (2.08 s)
+21:29:31.979  failover a93ceb w2 #54  attempt 1: 201 (2.06 s)
+21:29:31.979  failover a93ceb w0 #56  attempt 1: 201 (2.08 s)
+21:29:31.988  failover a93ceb w1 #60  attempt 1: 201 (2.09 s)
+21:29:33.206  HEALTH 200 {"node_id":1}
+21:29:34.521  failover a93ceb w3 #57  attempt 1: 201 (2.08 s)
+21:29:34.556  failover a93ceb w1 #61  attempt 1: 201 (2.07 s)
+21:29:34.557  failover a93ceb w0 #57  attempt 1: 201 (2.08 s)
+21:29:34.558  failover a93ceb w2 #55  attempt 1: 201 (2.08 s)
+21:29:36.260  HEALTH 200 {"node_id":1}
+21:29:37.109  failover a93ceb w3 #58  attempt 1: 201 (2.09 s)
+21:29:37.146  failover a93ceb w0 #58  attempt 1: 201 (2.09 s)
+21:29:37.146  failover a93ceb w1 #62  attempt 1: 201 (2.09 s)
+21:29:37.155  failover a93ceb w2 #56  attempt 1: 201 (2.10 s)
+21:29:39.692  ----- SUMMARY -----
+21:29:39.692  confirmed by API : 234
+21:29:39.693  never confirmed  : 0
+21:29:39.693  rows in database : 234
+21:29:39.693  duplicates       : 0
+21:29:39.693  RESULT: PASS
