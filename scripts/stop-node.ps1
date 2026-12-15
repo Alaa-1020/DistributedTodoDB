@@ -4,7 +4,8 @@ param(
     [int]$Node
 )
 
-$Root = "C:\CockroachDB\TodoCluster"
+. "$PSScriptRoot\config.ps1"
+
 $Store = Join-Path $Root "node$Node"
 $PidFile = Join-Path $Store "cockroach.pid"
 
@@ -26,8 +27,8 @@ if ($null -eq $Process) {
     exit 0
 }
 
-if ($Process.ExecutablePath -ne "C:\CockroachDB\cockroach-v23.1.30.windows-6.2-amd64\cockroach.exe" -or
-    $Process.CommandLine -notlike "*--store=$Store*") {
+if ($Process.ExecutablePath -ne $Exe -or
+    $Process.CommandLine -notlike "*--store=*$Store*") {
     Write-Host "PID does not match Node $Node. Refusing to stop it."
     exit 1
 }

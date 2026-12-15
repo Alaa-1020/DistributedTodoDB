@@ -1,5 +1,4 @@
-$Exe = "C:\CockroachDB\cockroach-v23.1.30.windows-6.2-amd64\cockroach.exe"
-
+. "$PSScriptRoot\config.ps1"
 Write-Host "Initializing CockroachDB cluster..."
 
 & $Exe init --insecure --host=localhost:26257

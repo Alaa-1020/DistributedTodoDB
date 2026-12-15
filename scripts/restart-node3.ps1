@@ -1,6 +1,4 @@
-
-$Exe = "C:\CockroachDB\cockroach-v23.1.30.windows-6.2-amd64\cockroach.exe"
-$Root = "C:\CockroachDB\TodoCluster"
+. "$PSScriptRoot\config.ps1"
 $Store = Join-Path $Root "node3"
 $LogDir = Join-Path $Root "logs"
 
@@ -14,7 +12,7 @@ $StartParams = @{
     ArgumentList = @(
         "start",
         "--insecure",
-        "--store=$Store",
+        "--store=`"$Store`"",
         "--listen-addr=localhost:26259",
         "--http-addr=localhost:8082",
         "--join=localhost:26257,localhost:26258,localhost:26259"

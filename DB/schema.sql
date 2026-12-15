@@ -83,5 +83,5 @@ CREATE TABLE IF NOT EXISTS idempotency_keys (
 );
 
 -- Index to efficiently delete or sweep expired idempotency records.
-CREATE INDEX IF NOT EXISTS idx_idempotency_expires_at
-    ON idempotency_keys (expires_at);
+CREATE INDEX IF NOT EXISTS idx_idempotency_expires_hash
+    ON idempotency_keys (expires_at) USING HASH;

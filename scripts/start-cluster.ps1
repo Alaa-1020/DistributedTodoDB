@@ -1,7 +1,4 @@
-
-$Exe = "C:\CockroachDB\cockroach-v23.1.30.windows-6.2-amd64\cockroach.exe"
-$Root = "C:\CockroachDB\TodoCluster"
-
+. "$PSScriptRoot\config.ps1"
 $Nodes = @(
     @{
         Name = "node1"
@@ -36,7 +33,7 @@ foreach ($Node in $Nodes) {
     $Arguments = @(
         "start",
         "--insecure",
-        "--store=$Store",
+        "--store=`"$Store`"",
         "--listen-addr=localhost:$Port",
         "--http-addr=localhost:$HttpPort",
         "--join=$JoinAddresses"
