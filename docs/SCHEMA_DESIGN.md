@@ -72,7 +72,7 @@ Prevents duplicate operations when clients or backend transactions retry after s
 | `idx_todos_user_status` | `todos (user_id, status) STORING (title, priority, due_date, version, updated_at)` | Optimizes the most frequent read query (*get all pending/completed todos for a user*). Using CockroachDB's `STORING` clause turns this into a **covering index**, eliminating an extra cross-node primary-key lookup. |
 | `idx_todos_user_created` | `todos (user_id, created_at DESC)` | Supports sorted/paginated feeds per user (`ORDER BY created_at DESC LIMIT N`). Prefixing with `user_id` prevents a global monotonic timestamp hotspot. |
 | `idempotency_keys_pkey` (auto) | `idempotency_keys (user_id, idempotency_key)` | Single-key lookup inside the write transaction to check if a request already ran. |
-|`idempotency_keys (expires_at) ← idempotency_keys (expires_at) USING HASH`| Allows fast background/cron cleanup of expired records (`DELETE FROM idempotency_keys WHERE expires_at < now()`). |
+| `idx_idempotency_expires_hash` | `idempotency_keys (expires_at) USING HASH` | Allows fast background/cron cleanup of expired records (`DELETE FROM idempotency_keys WHERE expires_at < now()`). |
 
 ---
 
